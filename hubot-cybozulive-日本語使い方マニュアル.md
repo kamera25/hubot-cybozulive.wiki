@@ -29,8 +29,9 @@ export HUBOT_CYBOZU_KEY=abcdef123456789abcdef123456789abcdef123 # ソフトウ�
 export HUBOT_CYBOZU_SECRET=123456789abcdef123456789abcdef123456789 # ソフトウェア登録時にもらったシークレットキー
 export HUBOT_CYBOZU_CHATROOMID=1%23456ABCD	# チャットルームID。以下に説明します。
   ```
- チャットルームIDはHubotを常駐させたいチャットルームのURL後ろの「chatRoomID=」以下を貼り付けてください。   
-(例 : チャットルームのURLが「[https://cybozulive.com/mpChat/view?chatRoomId=1%23456ABCD]()」の場合、 「1%23456ABCD」がチャットルームIDです。)
+ ・チャットルームIDはHubotを常駐させたいチャットルームのURL後ろの「chatRoomID=」以下を貼り付けてください。   
+(例 : チャットルームのURLが「[https://cybozulive.com/mpChat/view?chatRoomId=1%23456ABCD]()」の場合、 「1%23456ABCD」がチャットルームIDです。)  
+ ・チャットルームには何か1つ以上メッセージが書かれているようにしてください。(そうしないとエラーになります)
 
 6. Hubot を サイボウズLiveアダプターをくっつけて実行しましょう。
   ```sh
